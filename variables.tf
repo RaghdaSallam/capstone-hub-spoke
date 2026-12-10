@@ -46,3 +46,8 @@ variable "tags" {
   type        = map(string)
   default     = {}
 }
+
+variable "admin_ssh_public_key" {
+  description = "SSH public key installed on the private test VMs"
+  type        = string
+}
