@@ -15,3 +15,10 @@ crash.*.log
 .env.*
 .terraformrc
 terraform.rc
+
+# Terraform local files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+backend.hcl
